@@ -38,7 +38,7 @@ def transform_text(text):
     return " ".join(y)
 
 tfidf = pickle.load(open('vectorizer.pkl','rb'))
-model = pickle.load(open('model.pkl','rb'))
+model = pickle.load(open('modelsms.pkl','rb'))
 
 st.title("Email/SMS Spam Classifier")
 
